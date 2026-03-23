@@ -120,7 +120,16 @@ const ProtectedRoute = () => {
     }
 
     dispatch({ type: 'INITIALIZE', payload: { isAuthenticated: !!token } });
-  }, [token, localProxyValue, logout, setAuth, setLocalProxyValue]);
+  }, [
+    token,
+    localProxyValue,
+    logout,
+    setAuth,
+    setLocalProxyValue,
+    setModelType,
+    setInitState,
+    setIsFirstLaunch,
+  ]);
 
   if (state.loading || !state.initialized) {
     return (
